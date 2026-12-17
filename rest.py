@@ -38,3 +38,7 @@ def get_eggs():
         "total_entries": len(egg_records),
         "records": egg_records
     }
+import uvicorn
+
+if __name__ == "__main__":
+    uvicorn.run("rest:app", host="127.0.0.1", port=8000, reload=True)
