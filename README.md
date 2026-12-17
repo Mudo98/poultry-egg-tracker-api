@@ -51,3 +51,6 @@ A lightweight daily-logging and running-total web tool like this fits Kenyan SME
 4. **Car Washes, Boda Boda Fleet Owners & Local Salons/Barbershops**
    - **Use Case:** Logging daily vehicles washed, rider remittances, or services rendered per attendant with live daily revenue/count totals.
    - **Price Point:** **KES 15,000 – KES 25,000** one-time setup + **KES 1,500 – KES 2,500/month** maintenance.
+## Live Demo
+
+[View Live Kiambu Poultry Egg Tracker](https://onrender.com)
